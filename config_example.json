@@ -1,0 +1,4 @@
+{
+    "folder": "Absolute path to the folder where the project is located",
+    "video": "Name of the video file (must be located in the folder specified above)"
+}
